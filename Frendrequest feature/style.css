@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+body{
+    /* height: 100%;
+    width: 100%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+.card{
+    height: 35%;
+    width: 25%;
+    background-color: rgb(112, 210, 210);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50px;
+}
+h2{
+   color: red;
+   font-weight: 600;
+}
+button{
+    padding: 15px 20px;
+    background-color: cornsilk;
+    border-radius: 30px;
+    font-size: 20px;
+}
+button:active{
+    scale: 1.1;
+}

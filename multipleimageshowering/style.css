@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    background: #111;
+}
+.main .elem{
+    position: relative;
+    height: 100px;
+    width: 100%;
+    border-bottom: solid 1px #fff;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: 10px;
+}
+.main .elem h1{
+
+    color: #fff;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.main .elem img{
+    position: absolute;
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    opacity: 0;
+     pointer-events: none; 
+     transform: translate(-50%, -50%) scale(1.5);
+    /* transition: opacity 0.1s ease;  */
+}
